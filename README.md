@@ -22,7 +22,7 @@ Le fichier `index.html` contient 4 sections. Chacun écrit uniquement sa section
 | B | Grille de 6 cartes arrondies (3 colonnes x 2 lignes) | `<section id="cartes">` | *Fallou Niang* |
 | C | 1 grand bloc pleine largeur + 4 cercles alignés | `<section id="visuel">` | *Pape Madieng Niang* |
 | D | 2 blocs arrondis, 1 bloc large + 2 cercles, 2 cercles + 1 bloc large | `<section id="bas">` | *Fatou Sy Diop* |
-| Global | Squelette de la page, `<head>`, Tailwind | `index.html` | Chef de projet |
+| Global | Squelette de la page, `<head>`, Tailwind | `index.html` | *Babacar Seck* |
 
 Chef de projet : squelette, `<head>`, relecture et fusion des Pull Requests.
 
